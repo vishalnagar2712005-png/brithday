@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Surprise 🤍</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ==========================
+BACKGROUND VIDEO
+========================== -->
+<!-- 
+<video class="bg-video" autoplay muted loop playsinline>
+    <source src="vv.mp4" type="video/mp4">
+</video> -->
+
+<div class="overlay"></div>
+
+<!-- Floating Effects -->
+
+<div id="particles"></div>
+
+<div class="heart-container"></div>
+
+<div id="confetti-container"></div>
+
+<!-- ==========================
+PAGE 1 LOGIN
+========================== -->
+
+<section id="loginPage" class="page active">
+
+    <div class="glass-card">
+
+        <h1 class="logo">
+            Birthday Surprise 🤍
+        </h1>
+
+        <p class="subtitle">
+            A little surprise made with love ❤️
+        </p>
+
+        <div class="input-box">
+            <i class="fa-solid fa-user"></i>
+
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter Your Name">
+        </div>
+
+        <div class="input-box">
+
+            <i class="fa-solid fa-lock"></i>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Your DOB (DD-MM-YYYY)">
+        </div>
+
+        <p id="error"></p>
+
+        <button id="loginBtn">
+            Open Surprise
+            <i class="fa-solid fa-heart"></i>
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ==========================
+PAGE 2 START
+========================== -->
+
+<section id="birthdayPage" class="page">
+
+    <div class="birthday-container">
+
+        <h1 class="birthday-title">
+
+            HAPPIEST BIRTHDAY
+
+            <br>
+
+            <span>SALONI 🤍</span>
+
+        </h1>
+
+        <div class="cake-box">
+
+            <img
+                src="v3.jpeg"
+                class="cake"
+                alt="Birthday">
+
+        </div>
+
+        <p class="birthday-message">
+
+            Hey Dear ❤️
+
+            <br><br>
+
+            I hope you liked this little surprise.
+
+            <br><br>
+
+            I am wishing you in this way because I may never be able to wish you face to face.
+
+            <br><br>
+
+            Whenever you come in front of me, my eyes go down with shyness.
+
+            <br><br>
+
+            May Baba Mahakal always bless you.
+
+            <br><br>
+
+            Happy Birthday Once Again 🤍
+
+        </p>
+
+        <button id="surpriseBtn">
+            Click For Surprise ✨
+        </button>
+
+    </div>
+
+</section>
+
+<!-- PAGE 3 STARTS IN PART 2 -->
+
+<!-- ==========================
+PAGE 3 - ALBUM
+========================== -->
+
+<section id="albumPage" class="page">
+
+    <div class="album-container">
+
+        <h2 class="album-title">
+            Once Again Happy Birthday Saloni 🤍
+        </h2>
+
+        <!-- ==========================
+        MUSIC CARD
+        ========================== -->
+
+        <div class="music-card">
+
+            <div class="music-left">
+
+                <i class="fa-solid fa-music"></i>
+
+                <div>
+                    <h3>Birthday Song</h3>
+                    <p>Made With Love 🤍</p>
+                </div>
+
+            </div>
+
+            <audio id="audio" controls>
+                <source src="song.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+
+        </div>
+
+        <!-- ==========================
+        SLIDESHOW
+        ========================== -->
+
+        <div class="slideshow">
+
+            <div class="frame">
+
+                <img
+                    id="slideImage"
+                    src="v1.jpeg"
+                    alt="Birthday">
+
+                <div id="counter">
+                    1 / 10
+                </div>
+
+            </div>
+
+            <!-- ==========================
+            THUMBNAILS
+            ========================== -->
+
+            <div class="thumbs">
+
+                <img src="v1.jpeg" class="thumb active" data-index="0">
+                <img src="v2.jpeg" class="thumb" data-index="1">
+                <img src="v3.jpeg" class="thumb" data-index="2">
+                <img src="v4.jpeg" class="thumb" data-index="3">
+                <img src="v5.jpeg" class="thumb" data-index="4">
+
+                <img src="v6.jpeg" class="thumb" data-index="5">
+                <img src="v7.jpeg" class="thumb" data-index="6">
+                <img src="v8.jpeg" class="thumb" data-index="7">
+                <img src="v9.jpeg" class="thumb" data-index="8">
+                <img src="v10.jpg" class="thumb" data-index="9">
+
+            </div>
+
+            <!-- ==========================
+            FINAL MESSAGE
+            ========================== -->
+
+            <div class="final-message">
+
+                <h2>💖 Once Again Happy Birthday Saloni 💖</h2>
+
+                <p>
+
+                    May your smile always stay beautiful and bright.
+
+                    <br><br>
+
+                    May every dream come true.
+
+                    <br><br>
+
+                    May Baba Mahakal bless you with happiness,
+                    success and endless love.
+
+                    <br><br>
+
+                    Thank you for being such a wonderful person.
+
+                    <br><br>
+
+                    ❤️ Stay Happy ❤️
+
+                    <br>
+
+                    ❤️ Stay Blessed ❤️
+
+                    <br>
+
+                    ❤️ Keep Smiling Forever ❤️
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================
+FLOATING SPARKLES
+========================== -->
+
+<div class="sparkles">
+
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+    <span></span>
+
+</div>
+
+<!-- ==========================
+BALLOONS
+========================== -->
+
+<div class="balloons">
+
+    <div class="balloon balloon1"></div>
+    <div class="balloon balloon2"></div>
+    <div class="balloon balloon3"></div>
+    <div class="balloon balloon4"></div>
+    <div class="balloon balloon5"></div>
+
+</div>
+
+<!-- ==========================
+FOOTER
+========================== -->
+
+<footer>
+    Made With 🤍 For Saloni
+</footer>
+
+<!-- JavaScript -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
